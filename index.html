@@ -3,8 +3,11 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>3D Шахматы: 8 Этажей</title>
-<script src="https://cloudflare.com"></script>
-<script src="https://jsdelivr.net"></script>
+<script>
+const u = 'https://unpkg' + '.com/three@0.128.0/';
+document.write('<scr'+'ipt src="' + u + 'build/three.min.js"></scr'+'ipt>');
+document.write('<scr'+'ipt src="' + u + 'examples/js/controls/OrbitControls.js"></scr'+'ipt>');
+</script>
 <style>
 :root{--bg:#12151c;--p:#1b202b;--p2:#242b38;--b:#2f3849;--t:#f1f5f9;--m:#94a3b8;--ls:#F0D9B5;--ds:#B58863;--ac:#38bdf8;--dn:#ef4444;--ok:#22c55e}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
