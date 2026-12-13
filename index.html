@@ -98,6 +98,17 @@ body{background:var(--bg);color:var(--t);font-family:-apple-system,BlinkMacSyste
 .sc{background:var(--p);border:1px solid var(--b);border-radius:12px;padding:10px;font-size:12px;display:none;flex-direction:column;gap:8px}.sc.show{display:flex}
 .sg{display:grid;grid-template-columns:1fr 1fr;gap:6px}.sb{background:var(--p2);padding:7px;border-radius:8px;border:1px solid var(--b)}.sb b{display:block;font-size:15px;color:#fff;margin-top:2px}
 </style>
+<style>
+.bd{touch-action:none}
+.pc{width:84%;height:84%;pointer-events:none;filter:drop-shadow(0 2px 2px rgba(0,0,0,.32));position:relative;z-index:2}
+.pc-dash{animation:dashMove .3s cubic-bezier(.22,1,.36,1) forwards!important;z-index:10}
+@keyframes dashMove{0%{transform:translate(var(--dx),var(--dy)) scale(1.05)}100%{transform:translate(0,0) scale(1)}}
+.pc-lifted{animation:liftUp .3s cubic-bezier(.22,1,.36,1) forwards!important;filter:drop-shadow(0 4px 3px rgba(0,0,0,.35));z-index:10}
+@keyframes liftUp{0%{transform:translateY(0) scale(1)}100%{transform:translateY(-37%) scale(1.05)}}
+.pc-drop{animation:dropDown .3s cubic-bezier(.22,1,.36,1) forwards!important;z-index:10}
+@keyframes dropDown{0%{transform:translate(var(--dx,0),var(--dy,-37%)) scale(1.05)}100%{transform:translate(0,0) scale(1)}}
+.pc-drag{transition:none!important;animation:none!important;filter:drop-shadow(0 4px 3px rgba(0,0,0,.38));z-index:20}
+</style>
 </head>
 <body>
 <div class="app" id="app">
